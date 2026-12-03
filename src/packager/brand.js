@@ -30,23 +30,23 @@ If this is set to an empty string, the link is removed.
 */
 
 module.exports = {
-  APP_NAME: 'PotentiaMod Packager',
-  WEBSITE: 'https://potentiamod.github.io/packager/',
+  APP_NAME: 'KattoMod Packager',
+  WEBSITE: 'https://kattomod.github.io/packager/',
   COPYRIGHT_NOTICE: `Copyright (C) 2026 Crystal Franks
 
 The Source Code Form of this program is available under the terms of the
 Mozilla Public License, v. 2.0. You can obtain a copy of the license at
 https://www.mozilla.org/en-US/MPL/2.0/.`,
-  ACCENT_COLOR: '#4800cc',
-  SOURCE_CODE: 'https://github.com/PotentiaMod/packager',
+  ACCENT_COLOR: '#00dcbd',
+  SOURCE_CODE: 'https://github.com/KattoMod/packager',
   FEEDBACK_PRIMARY: {
     name: 'FaceBook',
     link: 'https://www.facebook.com/CrystalMae1990/'
   },
   FEEDBACK_SECONDARY: {
     name: 'GitHub',
-    link: 'https://github.com/PotentiaMod/scratch-gui/issues'
+    link: 'https://github.com/KattoMod/kattomod.github.io/issues'
   },
   DONATE: '',
-  PRIVACY_POLICY: 'https://potentiamod.github.io/online/privacy.html',
+  PRIVACY_POLICY: 'https://kattomod.github.io/online/privacy.html',
 };
